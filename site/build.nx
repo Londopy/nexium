@@ -979,7 +979,7 @@ fn pager(out: *mut String, pages: *List(Page), current: usize, root: []u8) {
 
 fn footer(out: *mut String, src: []u8) {
     out.append(format("<footer>Nexium is MIT licensed. This page is built from <a href=\"{}/blob/main/{}\">{}</a> by <code>site/build.nx</code>, a Nexium program.</footer>\n", .{REPO, src, esc(src)})[..])
-    out.append("</main>\n</div>\n</body>\n</html>\n")
+    out.append("</main>\n</div>\n<script data-goatcounter=\"https://londopy.goatcounter.com/count\" async src=\"https://gc.zgo.at/count.js\"></script>\n</body>\n</html>\n")
 }
 
 // ----- the API: JSON documents from the tree --------------------------------------

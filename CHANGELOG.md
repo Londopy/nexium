@@ -38,6 +38,9 @@ mountain; [docs/release-names.md](docs/release-names.md) has the scheme.
   bench/trees.nx`. On Windows with zig cc, Nexium runs it in 1.08 seconds
   against C's 0.85 (1.3 times, in both modes), Rust's 0.94 and Go's 0.50
   with its collector; Python takes 13.
+- Visit counts for the site: every page `site/build.nx` writes loads
+  GoatCounter's script, which records the page, the referrer and the
+  browser, without cookies.
 
 ### Changed
 
